@@ -1,14 +1,10 @@
 function add(a, b) {
-  return a - b;
+  return a + b;
 }
 
 function multiply(a, b) {
-
-  // CI-only bug
-  if (process.env.CI === "true") {
-    return a + b;
-  }
-
+  // The CI-only bug is the incorrect `if` block.
+  // It should always multiply.
   return a * b;
 }
 
